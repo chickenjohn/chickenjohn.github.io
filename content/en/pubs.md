@@ -12,4 +12,4 @@ title: Publications
 
 ## Thesis
 
-T. Ji, ["Accelerating Sparse Attention for Large Language Models on GEMM-Optimized Hardware"](https://www.proquest.com/dissertations-theses/accelerating-sparse-attention-large-language/docview/3356083203/se-2?accountid=14172), *Ph.D. Thesis, Stony Brook University, 2026*
+T. Ji, ["Accelerating Sparse Attention for Large Language Models on GEMM-Optimized Hardware"](https://www.proquest.com/dissertations-theses/accelerating-sparse-attention-large-language/docview/3356083203/se-2?accountid=14172), *Ph.D. Thesis, Stony Brook University, 2026* [<a href="/files/thesis.pdf" download>download pdf</a>]
